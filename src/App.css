@@ -1,0 +1,12 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0;
+  text-align: center;
+}
+
+button:hover{
+  background-color: oklch(0.705 0.213 47.604);
+  color: white;
+}
+@import "tailwindcss";
